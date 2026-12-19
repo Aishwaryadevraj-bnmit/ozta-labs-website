@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <title>Careers at Ozta Labs</title>
@@ -9,6 +9,7 @@
 <meta property="og:description" content="Join Ozta Labs. We welcome engineers, designers and innovators building AI products and digital platforms.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.oztalabs.com/careers">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
@@ -244,7 +245,7 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
 <header><div class="wrap nav">
   <a class="logo" href="/" aria-label="Ozta Labs home"><img src="/assets/ozta-logo.svg" alt="Ozta Labs" width="123" height="26"></a>
   <nav aria-label="Main"><a href="/#products">Services</a><a href="/#solutions">Solutions</a><a href="/#industries">Industries</a></nav>
-  <div class="nav-actions"><a class="nav-contact" href="/#contact">Contact</a><button class="tog" id="tog" type="button" aria-label="Switch to dark mode"></button></div>
+  <div class="nav-actions"><a class="nav-contact" href="/#contact">Contact</a></div>
 </div></header>
 <main>
 <section style="padding:72px 0 96px"><div class="wrap">
@@ -263,15 +264,5 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
   </div>
   <div class="legal">&copy; 2026 Ozta Labs Pvt. Ltd. All rights reserved.</div>
 </div></footer>
-<script>
-var root=document.documentElement,tg=document.getElementById('tog');
-var SUN='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>';
-var MOON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>';
-function cur(){return root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}
-function paint(){var d=cur()==='dark';tg.innerHTML=d?SUN:MOON;tg.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')}
-try{var sv=localStorage.getItem('ozta-theme');if(sv)root.setAttribute('data-theme',sv)}catch(e){}
-tg.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('ozta-theme',n)}catch(e){}paint()});
-paint();
-</script>
 </body>
 </html>
