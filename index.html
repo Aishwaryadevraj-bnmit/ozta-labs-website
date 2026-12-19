@@ -243,6 +243,7 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
 .nav-contact{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;text-decoration:none;transition:opacity .2s ease}
 .nav-contact:hover{opacity:.82}
 @media(max-width:760px){.nav{gap:12px}.nav nav{display:none}.nav-actions{gap:9px}.nav-contact{min-height:38px;padding:0 16px;font-size:13px}}
+.logo img{display:block;height:26px;width:auto}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -253,7 +254,7 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="logo" href="#top">Ozta Labs</a>
+  <a class="logo" href="#top" aria-label="Ozta Labs home"><img src="/assets/ozta-logo.svg" alt="Ozta Labs" width="123" height="26"></a>
   <nav aria-label="Main"><a href="#products">Services</a><a href="#solutions">Solutions</a><a href="#industries">Industries</a></nav>
   <div class="nav-actions"><a class="nav-contact" href="#contact">Contact</a><button class="tog" id="tog" type="button" aria-label="Switch to dark mode"></button></div>
 </div></header>
@@ -480,7 +481,7 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
 
 <footer><div class="wrap">
   <div class="fgrid">
-    <div><div class="logo">Ozta Labs</div><p style="color:var(--mute);max-width:30ch">Everyday Tech. Made Useful.</p></div>
+    <div><div class="logo"><img src="/assets/ozta-logo.svg" alt="Ozta Labs" width="123" height="26"></div><p style="color:var(--mute);max-width:30ch">Everyday Tech. Made Useful.</p></div>
     <div><h4>Explore</h4><a href="#products">Services</a><a href="#solutions">Solutions</a><a href="#industries">Industries</a></div>
     <div><h4>Company</h4><a href="about-us.html">About us</a><a href="about-us.html#team">Our team</a><a href="#recognitions">Recognitions</a><a href="#careers">Careers</a></div>
     <div><h4>Contact</h4><a href="mailto:rajath@oztalabs.com">rajath@oztalabs.com</a><a href="tel:+919483979042">+91 94839 79042</a><a href="mailto:work@oztalabs.com">Careers: work@oztalabs.com</a></div>
