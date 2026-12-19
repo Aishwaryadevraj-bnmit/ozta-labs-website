@@ -1,0 +1,32 @@
+# Ozta Labs: full description
+
+Ozta Labs Pvt. Ltd. designs and builds software, automation and industrial systems for the way businesses actually work. Tagline: "Everyday Tech. Made Useful."
+Website: https://www.oztalabs.com/
+
+## Services
+1. Digital Engineering & Software: web platforms, mobile apps and APIs built to last.
+2. AI & Automation: assistants and workflows that remove repetitive work.
+3. Energy & Industrial Technology: monitoring, daily checks and reporting for plants and sites.
+4. Enterprise Technology Solutions: internal tools, integrations and data platforms.
+5. Digital Products & Innovation: from first prototype to a product people pay for.
+
+## Industries
+Energy and solar; manufacturing; food and beverage; hiring and services.
+
+## Engagement models
+- Sprint: a fixed-scope build to prove an idea or ship one feature.
+- Product team: a dedicated team that designs, builds and runs a product.
+- Retainer: ongoing support, upgrades and monitoring after launch.
+
+## Recognition
+Recognised by the Startup Karnataka initiative, Government of Karnataka.
+
+## Insights (articles on the home page)
+- From manual work to intelligent operations: how AI and workflow automation help businesses
+- Digital transformation for solar power plants: connecting field teams, maintenance and performance data
+- The connected factory: how digital systems improve manufacturing visibility and coordination
+
+## Contact
+- Enquiries and sales: rajath@oztalabs.com, +91 94839 79042
+- Careers: work@oztalabs.com
+- Enquiry form: https://www.oztalabs.com/#contact

@@ -1,0 +1,16 @@
+# Ozta Labs
+
+> Ozta Labs Pvt. Ltd. is a technology company building business software, AI automation, and industrial operations systems. Tagline: "Everyday Tech. Made Useful."
+
+## Pages
+- [Home](https://www.oztalabs.com/): Services, solutions, industries, engagement models, insights and enquiry form
+- [About us](https://www.oztalabs.com/about-us): Who Ozta Labs is and what it does
+- [Careers](https://www.oztalabs.com/careers): Join Ozta Labs
+
+## Contact
+- Enquiries: rajath@oztalabs.com
+- Phone: +91 94839 79042
+- Careers: work@oztalabs.com
+
+## Optional
+- [Full description](https://www.oztalabs.com/llms-full.txt)

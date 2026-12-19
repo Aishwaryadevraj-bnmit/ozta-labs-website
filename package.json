@@ -1,0 +1,7 @@
+{
+  "name": "ozta-labs-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ozta Labs marketing website (static) with a serverless enquiry endpoint",
+  "engines": { "node": ">=18" }
+}
