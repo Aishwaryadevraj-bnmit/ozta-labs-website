@@ -245,6 +245,25 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
 .nav-contact:hover{opacity:.82}
 @media(max-width:760px){.nav{gap:12px}.nav nav{display:none}.nav-actions{gap:9px}.nav-contact{min-height:38px;padding:0 16px;font-size:13px}}
 .logo img{display:block;height:26px;width:auto}
+
+/* Requested updates */
+html,body{overflow-x:clip}
+.hero{padding-top:12px}.ecosystem{margin-top:0;padding-top:0}
+.mosaic div{margin-top:0!important;background:var(--soft)!important;color:var(--ink)!important;transition:background .25s,color .25s,box-shadow .25s,transform .25s}
+.mosaic div:hover,.ind a:hover{background:#2f4bff!important;color:#fff!important;box-shadow:0 12px 32px rgba(47,75,255,.45);transform:translateY(-4px)}
+.ind a{transition:background .25s,color .25s,box-shadow .25s,transform .25s}
+.card{border:2px solid transparent;transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:#2f4bff;box-shadow:0 0 18px rgba(47,75,255,.35)}
+.rail{--l:0px;--r:120px;padding-bottom:24px;scrollbar-width:none;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--l),#000 calc(100% - var(--r)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--l),#000 calc(100% - var(--r)),transparent)}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+@property --spin{syntax:"<angle>";initial-value:0deg;inherits:false}
+.chat{border:2px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,conic-gradient(from var(--spin),var(--line) 0 60%,#8fa0ff 78%,#2f4bff 90%,var(--line)) border-box;box-shadow:0 0 24px rgba(47,75,255,.18);animation:spin 4s linear infinite}
+@keyframes spin{to{--spin:360deg}}
+@media(prefers-reduced-motion:reduce){.chat{animation:none}}
+#desc h3{font-size:30px;font-weight:700;margin-top:32px}#desc p{color:var(--mute);font-size:18px;margin:14px 0 18px}#desc ul{padding-left:20px;line-height:1.9;margin:0 0 24px}
+.panel{display:grid;align-items:center;position:sticky;top:96px}.panel .vis{margin:0 auto;max-width:520px}
+@media(max-width:900px){.panel{position:static;min-height:0;padding:24px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -252,10 +271,11 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
 {"@type":"WebSite","@id":"https://www.oztalabs.com/#website","url":"https://www.oztalabs.com/","name":"Ozta Labs","publisher":{"@id":"https://www.oztalabs.com/#organization"}}
 ]}
 </script>
+<link rel="stylesheet" href="/glass.css">
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="logo" href="#top" aria-label="Ozta Labs home"><img src="/assets/ozta-logo.svg" alt="Ozta Labs" width="123" height="26"></a>
+  <a class="logo" href="#top" aria-label="Ozta Labs home"><img src="/assets/ozta-logo.jpg" alt="Ozta Labs" width="123" height="26"></a>
   <nav aria-label="Main"><a href="#products">Services</a><a href="#solutions">Solutions</a><a href="#industries">Industries</a></nav>
   <div class="nav-actions"><a class="nav-contact" href="#contact">Contact</a></div>
 </div></header>
@@ -265,11 +285,11 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
   <div class="hero">
 
     <div class="ecosystem">
-      <img src="/assets/img-04e9eebf02.webp" data-dark-src="/assets/img-53bccb6152.webp" alt="Hand-drawn connected industry ecosystem showing people, solar panels, manufacturing facilities, industrial equipment and digital technology working together">
+      <img src="/assets/img-04e9eebf02-trim.webp" data-dark-src="/assets/img-53bccb6152-trim.webp" alt="Hand-drawn connected industry ecosystem showing people, solar panels, manufacturing facilities, industrial equipment and digital technology working together">
     </div>
     <h1>Technology that moves business forward.</h1>
     <p>Everyday tech, made useful. Ozta Labs designs and builds software, automation and industrial systems for the way you actually work.</p>
-    <div class="cta"><a class="btn fill" href="#contact">Get started</a><a class="btn line" href="#contact">Contact sales</a></div>
+    <div class="cta"><a class="btn fill" href="#contact">Get started</a></div>
     <div class="mosaic" aria-hidden="true">
       <div><svg class='g' viewBox='0 0 48 48'><path d='M18 14 6 24l12 10M30 14l12 10-12 10'/></svg>Digital engineering</div><div><svg class='g' viewBox='0 0 48 48'><path d='M24 6c1 10 8 17 18 18-10 1-17 8-18 18-1-10-8-17-18-18 10-1 17-8 18-18z'/></svg>AI &amp; automation</div><div><svg class='g' viewBox='0 0 48 48'><circle cx='24' cy='24' r='8'/><path d='M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M38 10l-4 4M14 34l-4 4'/></svg>Energy &amp; industrial</div><div><svg class='g' viewBox='0 0 48 48'><path d='M10 42V10h20v32M30 20h8v22M16 18h8M16 26h8M16 34h8M4 42h40'/></svg>Enterprise systems</div><div><svg class='g' viewBox='0 0 48 48'><path d='M24 5 41 14v20L24 43 7 34V14zM7 14l17 9 17-9M24 23v20'/></svg>Digital products</div>
     </div>
@@ -307,14 +327,13 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
   <div class="kick">Solutions</div>
   <h2 class="sec-h">See your whole business click into place</h2>
   <div class="tabs">
-    <div class="tablist" role="tablist" aria-label="Solutions">
+    <div><div class="tablist" role="tablist" aria-label="Solutions">
       <button class="tab" role="tab" aria-selected="true" aria-controls="p" id="t0">Run operations</button>
       <button class="tab" role="tab" aria-selected="false" aria-controls="p" id="t1">Manage your team</button>
       <button class="tab" role="tab" aria-selected="false" aria-controls="p" id="t2">Sell and serve</button>
       <button class="tab" role="tab" aria-selected="false" aria-controls="p" id="t3">Understand your data</button>
       <button class="tab" role="tab" aria-selected="false" aria-controls="p" id="t4">Connect your tools</button>
-    </div>
-    <div class="panel" id="p" role="tabpanel"></div>
+    </div><div id="desc" aria-live="polite"></div></div><div class="panel" id="p" role="tabpanel"></div>
   </div>
 </div></section>
 
@@ -351,7 +370,7 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
       <div><div class="recognition-name">DPIIT</div><div class="recognition-caption">Recognised by the Department for Promotion of Industry and Internal Trade, Government of India.</div></div>
     </div>
     <div class="recognition-card">
-      <img src="/startupKar.svg" alt="Startup Karnataka logo" loading="lazy">
+      <img src="/assets/startup-karnataka.png" alt="Startup Karnataka logo" onerror="this.style.display='none'" loading="lazy">
       <div><div class="recognition-name">Startup Karnataka</div><div class="recognition-caption">Recognised by the Startup Karnataka initiative, Government of Karnataka.</div></div>
     </div>
   </div>
@@ -388,15 +407,15 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
   <h2 class="sec-h">Perspectives on building what’s next</h2>
   <p class="sec-p">Practical thinking across software, AI, energy and the systems that keep businesses moving.</p>
   <div class="insight-grid">
-    <a class="insight-card" href="#article-ai" aria-label="Read article: From manual work to intelligent operations">
+    <a class="insight-card" href="/article-ai" aria-label="Read article: From manual work to intelligent operations">
       <div class="insight-art"><img src="/assets/img-b193968bd2.webp" data-dark-src="/assets/img-8af3d081e7.webp" alt="Illustration of a person working with an AI assistant and connected digital dashboards"></div>
       <div class="insight-meta">AI &amp; automation · 5 min read</div><h3>From manual work to intelligent operations</h3><p>How connected workflows help teams reduce repetitive work and make faster decisions.</p><span class="read-link">Read article →</span>
     </a>
-    <a class="insight-card" href="#article-energy" aria-label="Read article: Making solar operations more visible">
+    <a class="insight-card" href="/article-energy" aria-label="Read article: Making solar operations more visible">
       <div class="insight-art"><img src="/assets/img-201a219dab.webp" data-dark-src="/assets/img-9c05d222d6.webp" alt="Illustration of a solar energy field engineer reviewing plant information on a tablet"></div>
       <div class="insight-meta">Energy &amp; industry · 4 min read</div><h3>Making solar operations more visible</h3><p>Why field data, maintenance records and performance dashboards belong in one view.</p><span class="read-link">Read article →</span>
     </a>
-    <a class="insight-card" href="#article-factory" aria-label="Read article: The connected factory">
+    <a class="insight-card" href="/article-factory" aria-label="Read article: The connected factory">
       <div class="insight-art"><img src="/assets/img-3e982735e3.webp" data-dark-src="/assets/img-d4995933b3.webp" alt="Illustration of workers and a robotic arm on a connected factory production line"></div>
       <div class="insight-meta">Manufacturing · 6 min read</div><h3>The connected factory: beyond the shop floor</h3><p>Bringing people, production, approvals and operational data into a shared system.</p><span class="read-link">Read article →</span>
     </a>
@@ -404,58 +423,11 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
 </div></section>
 
 
-<div class="article-reader" id="article-ai" hidden><div class="wrap"><button class="article-close" type="button" data-close>← Back to insights</button><article class="article-body">
-  <div class="kick">AI &amp; automation · Business operations</div><h2>From manual work to intelligent operations: how AI and workflow automation help businesses</h2>
-  <img class="article-hero-art" src="/assets/img-b193968bd2.webp" data-dark-src="/assets/img-8af3d081e7.webp" alt="A business professional collaborating with an AI assistant and digital workflow dashboards">
-  <p class="article-intro">Many growing businesses still depend on spreadsheets, phone calls and messaging groups to coordinate everyday work. These tools are familiar, but as teams and operations expand, information becomes scattered, approvals slow down and managers lose time chasing updates. Digital workflow automation brings routine work into a shared, trackable system.</p>
-  <h3>What are intelligent business operations?</h3>
-  <p>Intelligent operations combine clearly defined workflows, connected business software and automation. Instead of asking employees to manually pass every update from one person to another, a system can assign tasks, notify the right owner, collect evidence, route approvals and keep a live record of progress. Artificial intelligence can add another layer by helping people find information, summarise reports, classify requests and ask questions in natural language.</p>
-  <h3>Where can workflow automation make a difference?</h3>
-  <p>Useful starting points include purchase and expense approvals, employee onboarding, customer enquiries, service requests, inventory updates, daily site reports and recurring compliance checks. A field supervisor might submit a checklist from a mobile phone; the system can flag a missed inspection, notify the responsible manager and record the resolution. A business owner can then see outstanding work without waiting for a manually prepared report.</p>
-  <h3>Why connected data matters</h3>
-  <p>Automation is only as reliable as the information it uses. When customer records, project tasks, documents and operational data are held in disconnected tools, teams create duplicate entries and work from different versions of the truth. Integrating the systems a business already uses can reduce repeated data entry and create a consistent view of activity. Access controls, audit history and clear ownership are important parts of that foundation.</p>
-  <h3>How to introduce AI responsibly</h3>
-  <p>Start with a process that is repetitive, measurable and currently causes delays. Map the people, decisions, inputs and exceptions before choosing technology. Automate predictable steps first, keep human approval for sensitive decisions, and test the workflow with a small group. Measure cycle time, missed hand-offs, error rates and employee effort. AI should support accountable people, not make unreviewed decisions where judgement or customer trust is essential.</p>
-  <h3>Building a practical roadmap</h3>
-  <p>A useful roadmap typically moves from process discovery to a focused pilot, then integration and gradual rollout. Document the current process, define what success looks like, connect the minimum required systems and train the people who will use the workflow. Review adoption and outcomes after launch. This approach helps businesses avoid large, disconnected software projects and build capabilities around real operational needs.</p>
-  <p>At Ozta Labs, we design business software, AI assistants and workflow automation around the way teams actually work—from internal approvals and reporting to connected enterprise operations.</p>
-</article></div></div>
 
-<div class="article-reader" id="article-energy" hidden><div class="wrap"><button class="article-close" type="button" data-close>← Back to insights</button><article class="article-body">
-  <div class="kick">Energy &amp; industrial technology · Solar operations</div><h2>Digital transformation for solar power plants: connecting field teams, maintenance and performance data</h2>
-  <img class="article-hero-art" src="/assets/img-201a219dab.webp" data-dark-src="/assets/img-9c05d222d6.webp" alt="Solar plant engineer checking field information on a tablet beside solar panels">
-  <p class="article-intro">Solar power plants are distributed operating environments. Their performance depends not only on panels and inverters, but also on inspections, preventive maintenance, workforce coordination, safety processes and timely issue resolution. Digital tools can connect these activities so plant teams have a clearer picture of what is happening in the field.</p>
-  <h3>The operational visibility challenge</h3>
-  <p>Daily inspections, equipment observations, work permits, contractor attendance, spare-part requests and maintenance updates may be recorded in separate registers or spreadsheets. When information is fragmented, supervisors can struggle to identify overdue actions, recurring faults or work that is waiting for approval. A central operations platform can make these activities easier to track while preserving the detail behind each update.</p>
-  <h3>Digitising field inspections and maintenance</h3>
-  <p>Mobile checklists allow technicians and supervisors to record inspections at the point of work, attach photographs, note equipment identifiers and create follow-up tasks. Preventive maintenance schedules can generate reminders, while corrective maintenance workflows can assign an owner, priority and due date. A clear status history helps teams understand whether an issue is reported, assigned, in progress or closed.</p>
-  <h3>Connecting people, contractors and materials</h3>
-  <p>Plant operations involve employees, contractors, security personnel, stores and management. Digital workforce records, visitor logs, task assignments and material movement workflows can reduce coordination gaps. Role-based access helps each person see the information relevant to their responsibilities, while managers retain a consolidated view of site activity.</p>
-  <h3>Dashboards and SCADA data</h3>
-  <p>Operational dashboards can bring together work-order status, inspection completion, downtime reasons, open safety actions and other business metrics. Where suitable interfaces are available, plant software can also integrate with SCADA or monitoring systems to display selected generation and equipment signals alongside operational records. The two data sources serve different purposes: SCADA provides equipment and process telemetry, while an operations platform captures the people, tasks and decisions around the plant. Integration should be designed around validated data access, timestamps and clear ownership.</p>
-  <h3>Measuring the value of a connected solar plant</h3>
-  <p>Useful measures include inspection completion, maintenance response time, repeat fault frequency, overdue work orders, contractor activity and time taken to close corrective actions. Establish a baseline before deployment and review the same measures after adoption. Better information does not replace sound engineering or maintenance practice; it helps teams coordinate that work with greater consistency.</p>
-  <p>Ozta Labs builds digital systems for energy and industrial environments, including field applications, workforce workflows, maintenance tracking and operational dashboards designed around site requirements.</p>
-</article></div></div>
 
-<div class="article-reader" id="article-factory" hidden><div class="wrap"><button class="article-close" type="button" data-close>← Back to insights</button><article class="article-body">
-  <div class="kick">Manufacturing · Enterprise systems</div><h2>The connected factory: how digital systems improve manufacturing visibility and coordination</h2>
-  <img class="article-hero-art" src="/assets/img-3e982735e3.webp" data-dark-src="/assets/img-d4995933b3.webp" alt="Factory workers coordinating a robotic arm and connected production line">
-  <p class="article-intro">A factory is a network of people, machines, materials and decisions. Production plans change, equipment needs attention, materials move between stores and workstations, and supervisors must respond to issues without losing sight of delivery commitments. Connected factory systems help bring these activities into a shared operational view.</p>
-  <h3>Why shop-floor information gets fragmented</h3>
-  <p>In many small and mid-sized manufacturing businesses, production updates are shared through paper registers, spreadsheets, calls and informal messages. This can make it difficult to know which jobs are on schedule, which machines are awaiting maintenance, whether materials are available or who owns an unresolved issue. Information may be accurate in one department but arrive too late for another team to act.</p>
-  <h3>Digitising daily production workflows</h3>
-  <p>Digital production tracking can record job status, shift handovers, output updates, quality checks and reasons for delays. Mobile-first interfaces let supervisors enter information close to the work rather than returning to an office to update a spreadsheet. Workflows can route exceptions to the right person and maintain a record of actions taken.</p>
-  <h3>Maintenance, quality and material coordination</h3>
-  <p>Maintenance requests can be linked to equipment, priority, assigned technicians and completion notes. Quality processes can capture inspection results, non-conformance details and corrective actions. Material workflows can record requests, issue and receipt so teams can identify shortages and understand where a job is waiting. These capabilities work best when they share common identifiers for machines, jobs, products and locations.</p>
-  <h3>Dashboards that support decisions</h3>
-  <p>A useful manufacturing dashboard should answer practical questions: What is running? What is delayed? Which jobs need attention? What maintenance is overdue? Which quality issues remain open? The right measures depend on the operation, but may include plan-versus-actual output, downtime categories, work-in-progress, first-pass quality and order status. Dashboards should be based on defined data ownership and consistent update practices.</p>
-  <h3>Integrating with existing factory systems</h3>
-  <p>Not every factory needs to replace its existing software. A digital operations layer can sometimes connect to ERP, inventory, machine monitoring or other systems through available APIs, data exports or approved interfaces. Before integration, teams should define which system is authoritative for each data type, how often information should update and how exceptions are handled. Security, user permissions and continuity during network outages also matter on the shop floor.</p>
-  <h3>A practical path to a connected factory</h3>
-  <p>Begin with one production line, workflow or recurring coordination problem. Map the current process, agree on a small set of measures, test the solution with supervisors and operators, and refine it before expanding. Involving the people who use the system every day is essential: adoption depends on tools that are quick, clear and useful in real working conditions.</p>
-  <p>Ozta Labs develops enterprise software and industrial operations platforms that connect teams, tasks, materials, approvals and reporting—helping manufacturers build a more visible and coordinated operation.</p>
-</article></div></div>
+
+
+
 
 <section id="contact"><div class="wrap">
   <h2 class="sec-h">Tell us what you’re building</h2>
@@ -475,14 +447,14 @@ html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba
 <div class="wrap">
   <div class="final">
     <h2>Make your next move</h2>
-    <div class="cta"><a class="btn fill" href="#contact">Get started</a><a class="btn line" href="#contact">Contact sales</a></div>
+    <div class="cta"><a class="btn fill" href="#contact">Get started</a></div>
   </div>
 </div>
 </main>
 
 <footer><div class="wrap">
   <div class="fgrid">
-    <div><div class="logo"><img src="/assets/ozta-logo.svg" alt="Ozta Labs" width="123" height="26"></div><p style="color:var(--mute);max-width:30ch">Everyday Tech. Made Useful.</p></div>
+    <div><div class="logo"><img src="/assets/ozta-logo.jpg" alt="Ozta Labs" width="123" height="26"></div><p style="color:var(--mute);max-width:30ch">Everyday Tech. Made Useful.</p></div>
     <div><h4>Explore</h4><a href="#products">Services</a><a href="#solutions">Solutions</a><a href="#industries">Industries</a></div>
     <div><h4>Company</h4><a href="about-us.html">About us</a><a href="about-us.html#team">Our team</a><a href="#recognitions">Recognitions</a><a href="#careers">Careers</a></div>
     <div><h4>Contact</h4><a href="mailto:rajath@oztalabs.com">rajath@oztalabs.com</a><a href="tel:+919483979042">+91 94839 79042</a><a href="mailto:work@oztalabs.com">Careers: work@oztalabs.com</a></div>
@@ -499,7 +471,7 @@ var P=[
 ["Connect your tools","We join up the systems you already use so nobody retypes anything.",["API and webhook integrations","Data migration","Single sign-on"]]];
 var tabs=document.querySelectorAll('.tab'),panel=document.getElementById('p');
 function show(i){tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i)});var d=P[i];
-panel.setAttribute('aria-labelledby','t'+i);
+panel.setAttribute('aria-labelledby','t'+i);document.getElementById('t'+i).after(document.getElementById('desc'));
 var V=[
 `<svg viewBox='0 0 320 170' role='img' aria-label='Checklist with approval status'><rect x='4' y='4' width='312' height='162' rx='16' fill='var(--bg)' stroke='var(--line)' stroke-width='2'/><rect x='20' y='18' width='96' height='10' rx='5' fill='var(--ink)'/><circle cx='32' cy='50' r='10' fill='var(--accent)'/><path d='M27 50l4 4 8-8' stroke='var(--bg)' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='52' y='46' width='130' height='8' rx='4' fill='var(--line)'/><rect x='236' y='42' width='64' height='16' rx='8' fill='var(--accent)'/><circle cx='32' cy='80' r='10' fill='var(--accent)'/><path d='M27 80l4 4 8-8' stroke='var(--bg)' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='52' y='76' width='96' height='8' rx='4' fill='var(--line)'/><rect x='236' y='72' width='64' height='16' rx='8' fill='var(--accent)'/><circle cx='32' cy='110' r='10' fill='var(--accent)'/><path d='M27 110l4 4 8-8' stroke='var(--bg)' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='52' y='106' width='116' height='8' rx='4' fill='var(--line)'/><rect x='236' y='102' width='64' height='16' rx='8' fill='var(--accent)'/><circle cx='32' cy='140' r='9' fill='none' stroke='var(--ink)' stroke-width='3'/><rect x='52' y='136' width='84' height='8' rx='4' fill='var(--line)'/><rect x='236' y='132' width='64' height='16' rx='8' fill='var(--ink)'/></svg>`,
 `<svg viewBox='0 0 320 170' role='img' aria-label='Team tasks, calendar and shared files'><rect x='4' y='4' width='312' height='162' rx='16' fill='var(--bg)' stroke='var(--line)' stroke-width='2'/><circle cx='36' cy='42' r='14' fill='var(--ink)' stroke='var(--bg)' stroke-width='3'/><circle cx='60' cy='42' r='14' fill='var(--accent)' stroke='var(--bg)' stroke-width='3'/><circle cx='84' cy='42' r='14' fill='var(--line)' stroke='var(--bg)' stroke-width='3'/><circle cx='28' cy='84' r='6' fill='var(--accent)'/><rect x='44' y='80' width='110' height='8' rx='4' fill='var(--line)'/><circle cx='28' cy='108' r='6' fill='var(--ink)'/><rect x='44' y='104' width='80' height='8' rx='4' fill='var(--line)'/><circle cx='28' cy='132' r='6' fill='var(--ink)'/><rect x='44' y='128' width='96' height='8' rx='4' fill='var(--line)'/><rect x='188' y='18' width='116' height='104' rx='12' fill='var(--soft)'/><rect x='198' y='28' width='46' height='8' rx='4' fill='var(--ink)'/><g fill='var(--bg)'><rect x='198' y='48' width='26' height='20' rx='5'/><rect x='230' y='48' width='26' height='20' rx='5'/><rect x='262' y='48' width='32' height='20' rx='5' fill='var(--accent)'/><rect x='198' y='74' width='26' height='20' rx='5' fill='var(--ink)'/><rect x='230' y='74' width='26' height='20' rx='5'/><rect x='262' y='74' width='32' height='20' rx='5'/><rect x='198' y='100' width='26' height='14' rx='5'/><rect x='230' y='100' width='26' height='14' rx='5'/></g><rect x='188' y='132' width='116' height='24' rx='12' fill='var(--ink)'/><rect x='200' y='142' width='10' height='8' rx='2' fill='var(--bg)'/><path d='M202 142v-3a3 3 0 0 1 6 0v3' stroke='var(--bg)' stroke-width='2' fill='none'/><rect x='218' y='141' width='64' height='6' rx='3' fill='var(--bg)'/></svg>`,
@@ -507,8 +479,8 @@ var V=[
 `<svg viewBox='0 0 320 170' role='img' aria-label='Dashboard with metrics and trend line'><g fill='var(--soft)'><rect x='20' y='14' width='86' height='38' rx='10'/><rect x='117' y='14' width='86' height='38' rx='10'/><rect x='214' y='14' width='86' height='38' rx='10'/></g><rect x='30' y='24' width='40' height='9' rx='4.5' fill='var(--ink)'/><rect x='30' y='38' width='26' height='6' rx='3' fill='var(--line)'/><rect x='127' y='24' width='40' height='9' rx='4.5' fill='var(--ink)'/><rect x='127' y='38' width='26' height='6' rx='3' fill='var(--line)'/><rect x='224' y='24' width='40' height='9' rx='4.5' fill='var(--accent)'/><rect x='224' y='38' width='26' height='6' rx='3' fill='var(--line)'/><rect x='20' y='64' width='280' height='96' rx='14' fill='var(--soft)'/><path d='M34 100h252M34 126h252' stroke='var(--line)' stroke-width='2'/><path d='M34 140 80 120l46 8 46-30 46 8 68-26v50H34z' fill='var(--accent)' opacity='.15'/><polyline points='34,140 80,120 126,128 172,98 218,106 286,80' fill='none' stroke='var(--accent)' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='286' cy='80' r='6' fill='var(--accent)'/></svg>`,
 `<svg viewBox='0 0 320 170' role='img' aria-label='Connected apps around a central hub'><g stroke='var(--ink)' stroke-width='3' stroke-dasharray='6 6'><path d='M45 45 160 85'/><path d='M275 45 160 85'/><path d='M45 125 160 85'/><path d='M275 125 160 85'/></g><circle cx='160' cy='85' r='32' fill='var(--accent)'/><rect x='146' y='78' width='28' height='14' rx='7' fill='var(--bg)'/><rect x='20' y='20' width='50' height='50' rx='14' fill='var(--ink)'/><rect x='250' y='20' width='50' height='50' rx='14' fill='var(--soft)' stroke='var(--ink)' stroke-width='3'/><rect x='20' y='100' width='50' height='50' rx='14' fill='var(--soft)' stroke='var(--ink)' stroke-width='3'/><rect x='250' y='100' width='50' height='50' rx='14' fill='var(--ink)'/><g fill='var(--bg)'><rect x='32' y='38' width='26' height='6' rx='3'/><rect x='32' y='50' width='16' height='6' rx='3'/><rect x='262' y='118' width='26' height='6' rx='3'/><rect x='262' y='130' width='16' height='6' rx='3'/></g><g fill='var(--ink)'><rect x='262' y='38' width='26' height='6' rx='3'/><rect x='262' y='50' width='16' height='6' rx='3'/><rect x='32' y='118' width='26' height='6' rx='3'/><rect x='32' y='130' width='16' height='6' rx='3'/></g></svg>`
 ][i];
-panel.innerHTML='<h3>'+d[0]+'</h3><p>'+d[1]+'</p><ul>'+d[2].map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="btn fill" href="#contact">Learn more</a><div class="vis">'+V+'</div>'}
-tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i)})});show(0);
+document.getElementById('desc').innerHTML='<h3>'+d[0]+'</h3><p>'+d[1]+'</p><ul>'+d[2].map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="btn fill" href="#contact">Learn more</a>';panel.innerHTML='<div class="vis">'+V+'</div>'}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i);t.scrollIntoView({block:'nearest'})})});show(0);
 
 var PAGE_T0=Date.now(),f=document.getElementById('f'),st=document.getElementById('status');
 f.addEventListener('submit',function(e){e.preventDefault();var ok=true;
@@ -516,43 +488,28 @@ f.addEventListener('submit',function(e){e.preventDefault();var ok=true;
 if(!v)msg='Enter your '+(n==='message'?'message':n)+'.';else if(n==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))msg='Enter a valid email address.';
 m.textContent=msg;if(msg)ok=false});
 if(!ok){st.textContent='Fix the highlighted fields and send again.';return}
-var btn=f.querySelector('button[type=submit]');
-st.textContent='Sending\u2026';btn.disabled=true;
-var payload={};new FormData(f).forEach(function(v,k){payload[k]=typeof v==='string'?v.trim():v});
-payload.elapsed=Date.now()-PAGE_T0;payload.page=location.href;
-fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
-.then(function(r){return r.json().catch(function(){return{}}).then(function(j){return{ok:r.ok,j:j}})})
-.then(function(res){
- if(res.ok){f.reset();st.textContent='Thank you. Your message has been sent and we will reply soon.'}
- else{st.textContent=(res.j&&res.j.error)||'Sorry, something went wrong. Please try again or email us directly.'}
-}).catch(function(){st.textContent='Network error. Please try again or email us directly.'})
-.then(function(){btn.disabled=false});});
+var v=function(n){return f.elements[n]?f.elements[n].value.trim():''};
+var body=v('message')+'\n\nName: '+v('name')+'\nEmail: '+v('email')+(v('area')?'\nArea of interest: '+v('area'):'');
+location.href='mailto:rajath@oztalabs.com?subject='+encodeURIComponent('Website enquiry from '+v('name'))+'&body='+encodeURIComponent(body);
+st.textContent='Your email app should open. Press Send there, or write to rajath@oztalabs.com.';});
 
-document.querySelectorAll('.insight-card').forEach(function(card){
-  card.addEventListener('click',function(e){
-    e.preventDefault();
-    var target=document.querySelector(card.getAttribute('href'));
-    if(!target)return;
-    document.getElementById('insights').hidden=true;
-    document.querySelectorAll('.article-reader').forEach(function(panel){panel.hidden=panel!==target});
-    target.hidden=false;
-    history.pushState({article:target.id},'', '#'+target.id);
-    target.scrollIntoView({behavior:'smooth',block:'start'});
-  });
-});
-document.querySelectorAll('[data-close]').forEach(function(btn){
-  btn.addEventListener('click',function(){
-    document.querySelectorAll('.article-reader').forEach(function(panel){panel.hidden=true});
-    document.getElementById('insights').hidden=false;
-    history.pushState({},'', '#insights');
-    document.getElementById('insights').scrollIntoView({behavior:'smooth',block:'start'});
-  });
-});
-window.addEventListener('popstate',function(){
-  document.querySelectorAll('.article-reader').forEach(function(panel){panel.hidden=true});
-  document.getElementById('insights').hidden=false;
-});
-
+if(/^#article-/.test(location.hash))location.replace('/'+location.hash.slice(1));
+</script>
+<script>
+(function(){var r=document.querySelector('.rail'),x,l,m;if(!r)return;
+function f(){r.style.setProperty('--l',r.scrollLeft>4?'120px':'0px');r.style.setProperty('--r',r.scrollLeft<r.scrollWidth-r.clientWidth-4?'120px':'0px')}
+r.addEventListener('scroll',f);addEventListener('resize',f);f();
+r.addEventListener('dragstart',function(e){e.preventDefault()});
+r.addEventListener('pointerdown',function(e){m=false;if(e.pointerType==='mouse'&&e.button===0){x=e.clientX;l=r.scrollLeft}});
+addEventListener('pointermove',function(e){if(x==null)return;var d=e.clientX-x;if(Math.abs(d)>5){m=true;r.classList.add('drag')}if(m)r.scrollLeft=l-d});
+addEventListener('pointerup',function(){x=null;r.classList.remove('drag')});
+r.addEventListener('click',function(e){if(m){e.preventDefault();m=false}},true);
+})();
+</script>
+<script>
+(function(){var r=document.querySelector('.rail');if(!r)return;var n=document.createElement('div');n.className='arrows';
+[[-1,'\u2190','Previous services'],[1,'\u2192','More services']].forEach(function(a){var b=document.createElement('button');b.type='button';b.textContent=a[1];b.setAttribute('aria-label',a[2]);b.onclick=function(){r.scrollBy({left:a[0]*r.clientWidth*.7,behavior:'smooth'})};n.appendChild(b)});
+r.after(n);function f(){n.children[0].disabled=r.scrollLeft<5;n.children[1].disabled=r.scrollLeft>r.scrollWidth-r.clientWidth-5}r.addEventListener('scroll',f);addEventListener('resize',f);f()})();
 </script>
 </body>
 </html>

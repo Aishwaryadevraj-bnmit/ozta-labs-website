@@ -1,0 +1,42 @@
+/* logo */
+.logo img{height:20px!important;width:auto!important}
+.nav{height:60px}
+/* glass */
+body{background:radial-gradient(40vw 40vw at 10% 20%,rgba(47,75,255,.16),transparent 70%),radial-gradient(45vw 45vw at 90% 55%,rgba(120,170,255,.18),transparent 70%),radial-gradient(40vw 40vw at 30% 95%,rgba(150,110,255,.13),transparent 70%),var(--bg);background-attachment:fixed}
+header{background:color-mix(in srgb,var(--bg) 55%,transparent)!important;-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom-color:color-mix(in srgb,var(--line) 60%,transparent)!important}
+.band,.panel,.card,.ind a,.mosaic div,.plan,.insight-card,.recognition-card,footer,form{background:color-mix(in srgb,var(--soft) 55%,transparent)!important;-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),0 8px 30px rgba(20,30,90,.07)}
+form{padding:28px;border-radius:24px}
+.mosaic div:hover,.ind a:hover{background:#2f4bff!important}
+/* centre alignment */
+main,footer{text-align:center}
+.kick,.sec-h,.sec-p,.band p,.final h2{margin-left:auto!important;margin-right:auto!important}
+.cta{justify-content:center!important}
+.tab,#desc{text-align:center}
+.panel ul,#desc ul{list-style-position:inside;padding-left:0}
+form{margin-left:auto;margin-right:auto;text-align:left}
+form button{justify-self:center;grid-column:1/-1}
+#status{text-align:center}
+.recognition-grid{justify-content:center;margin-left:auto;margin-right:auto}
+.ind a{align-items:center}.ind a h3{margin-top:auto}
+.article-body{max-width:760px;margin:0 auto}
+.article-body h2,.article-body h3{text-align:center}
+.article-body p,.article-body li{text-align:left}
+.back{display:inline-block;margin:32px 0 20px;color:var(--accent);font-weight:600}
+
+.logo img{mix-blend-mode:multiply}
+/* description opens under the chosen item */
+.tablist #desc{padding:4px 0 28px;border-bottom:1px solid var(--line)}
+#desc h3{display:none}
+/* next card stays visible, with arrows */
+.rail{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.45),#000 var(--l),#000 calc(100% - var(--r)),rgba(0,0,0,.45))!important;mask-image:linear-gradient(90deg,rgba(0,0,0,.45),#000 var(--l),#000 calc(100% - var(--r)),rgba(0,0,0,.45))!important}
+.arrows{display:flex;justify-content:center;gap:14px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:0;background:#2f4bff;color:#fff;font-size:20px;cursor:pointer}
+.arrows button:disabled{opacity:.3;cursor:default}
+/* about page */
+.hero{margin-left:auto;margin-right:auto}.hero h1,.hero p,.section h2,.section-head p,.contact-panel h2,.contact-panel p{margin-left:auto;margin-right:auto}
+.hero-actions{justify-content:center}
+.section-head,.contact-panel{grid-template-columns:1fr;justify-items:center}
+.recognition{align-items:center}.recognition img{object-position:center}
+.story-copy,.principle,.recognition{background:color-mix(in srgb,var(--soft) 55%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+img[src="/assets/startup-karnataka.png"]{height:64px!important;width:auto!important;max-width:100%!important;object-fit:contain;margin:0 auto}
+@media(prefers-color-scheme:dark){img[src="/assets/startup-karnataka.png"]{background:#fff;border-radius:10px;padding:8px}}

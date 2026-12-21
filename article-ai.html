@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>From manual work to intelligent operations: how AI and workflow automation help businesses | Ozta Labs</title>
+<meta name="keywords" content="business software development, AI workflow automation, solar plant operations software, manufacturing software, industrial digital transformation, enterprise technology, field operations management">
+<link rel="canonical" href="https://www.oztalabs.com/article-ai">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fff;--ink:#0a0a0a;--mute:#5c5c5c;--soft:#f3f3f3;--line:#e2e2e2;--accent:#2f4bff;--onink:#fff;--btn:#0a0a0a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0d;--ink:#f5f5f5;--mute:#a3a3a3;--soft:#18181b;--line:#2a2a2e;--accent:#7b8cff;--onink:#0a0a0a;--btn:#f5f5f5}}
+:root[data-theme="dark"]{--bg:#0b0b0d;--ink:#f5f5f5;--mute:#a3a3a3;--soft:#18181b;--line:#2a2a2e;--accent:#7b8cff;--onink:#0a0a0a;--btn:#f5f5f5}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;gap:28px;height:68px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.03em}
+.nav nav{display:flex;gap:24px;font-size:15px;font-weight:500;margin-right:auto}
+.nav nav a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 22px;font:600 15px Inter,system-ui,sans-serif;border:1.5px solid var(--btn);cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.fill{background:var(--btn);color:var(--onink)}
+.btn.line{background:transparent;color:var(--ink)}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.04;margin:0}
+.hero{padding:72px 0 56px;text-align:center}
+.hero h1{font-size:clamp(44px,8vw,96px);font-weight:800;max-width:14ch;margin:0 auto}
+.hero p{font-size:20px;color:var(--mute);max-width:46ch;margin:24px auto 32px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.mosaic{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:56px}
+.mosaic div{aspect-ratio:3/4;border-radius:20px;background:var(--soft);display:flex;align-items:flex-end;padding:16px;font-weight:700;font-size:15px;text-align:left;letter-spacing:-.01em}
+.mosaic div:nth-child(1){background:var(--ink);color:var(--onink)}
+.mosaic div:nth-child(3){background:var(--accent);color:#fff}
+.mosaic div:nth-child(2),.mosaic div:nth-child(4){margin-top:28px}
+.band{background:var(--soft);border-radius:28px;padding:56px;margin:24px 0;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.band h2{font-size:clamp(32px,4.6vw,56px);font-weight:800}
+.band p{color:var(--mute);font-size:18px;margin:16px 0 24px;max-width:44ch}
+.chat{background:var(--bg);border-radius:20px;padding:20px;border:1px solid var(--line);font-size:15px}
+.chat .u{background:var(--ink);color:var(--onink);border-radius:16px 16px 4px 16px;padding:10px 14px;margin-left:auto;width:fit-content;max-width:85%}
+.chat .a{background:var(--soft);border-radius:16px 16px 16px 4px;padding:10px 14px;margin-top:10px;max-width:90%}
+section{padding:72px 0}
+.kick{font-weight:600;color:var(--mute);margin-bottom:12px;font-size:15px}
+.sec-h{font-size:clamp(34px,5vw,60px);font-weight:800;max-width:18ch}
+.sec-p{color:var(--mute);font-size:18px;max-width:52ch;margin:16px 0 0}
+.rail{display:flex;gap:16px;overflow-x:auto;padding:36px 0 8px;scroll-snap-type:x mandatory}
+.card{flex:0 0 min(340px,80vw);scroll-snap-align:start;background:var(--soft);border-radius:24px;padding:24px;display:flex;flex-direction:column;min-height:420px}
+.card .art{flex:1;border-radius:16px;margin-bottom:20px;display:grid;place-items:center;min-height:200px;background:var(--bg)}
+.card h3{font-size:24px;font-weight:700}
+.card p{color:var(--mute);margin:8px 0 0;font-size:15px}
+.shape{width:96px;height:96px;background:var(--ink);border-radius:24px}
+.s2{border-radius:50%;background:var(--accent)}
+.s3{border-radius:48px 8px 48px 8px}
+.s4{width:110px;height:70px;border-radius:12px;box-shadow:0 0 0 10px var(--soft),0 0 0 12px var(--ink);background:var(--bg)}
+.s5{background:linear-gradient(135deg,var(--accent) 50%,var(--ink) 50%)}
+.tabs{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;margin-top:40px;align-items:start}
+.tablist{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.tab{background:none;border:0;border-bottom:1px solid var(--line);text-align:left;padding:22px 0;font:700 26px Inter,system-ui,sans-serif;letter-spacing:-.03em;color:var(--mute);cursor:pointer}
+.tab[aria-selected="true"]{color:var(--ink)}
+.panel{background:var(--soft);border-radius:28px;padding:40px;min-height:340px}
+.panel h3{font-size:30px;font-weight:800}
+.panel p{color:var(--mute);font-size:18px;margin:14px 0 22px}
+.panel ul{margin:0 0 26px;padding-left:20px;line-height:1.9}
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.ind a{background:var(--soft);border-radius:24px;padding:24px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;transition:background .2s}
+.ind a:hover{background:var(--ink);color:var(--onink)}
+.ind h3{font-size:26px;font-weight:700}
+.ind p{margin:0;font-size:15px;opacity:.7}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.plan{border:1.5px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.plan.best{border-color:var(--ink)}
+.plan h3{font-size:26px;font-weight:800}
+.plan p{color:var(--mute);margin:0;flex:1}
+.tag{font-size:13px;font-weight:700;background:var(--ink);color:var(--onink);padding:4px 10px;border-radius:99px;width:fit-content}
+.final{background:var(--ink);color:var(--onink);border-radius:32px;padding:72px 32px;text-align:center;margin:24px 0}
+.final h2{font-size:clamp(36px,6vw,72px);font-weight:800;max-width:14ch;margin:0 auto 28px}
+.final .btn.fill{background:var(--onink);color:var(--ink);border-color:var(--onink)}
+.final .btn.line{color:var(--onink);border-color:var(--onink)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px;max-width:760px}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.full{grid-column:1/-1}
+.err{color:#c62828;font-size:13px;min-height:16px;font-weight:500}
+#status{grid-column:1/-1;font-weight:500}
+footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
+footer h4{margin:0 0 12px;font-size:15px}
+footer a{display:block;color:var(--mute);padding:3px 0}
+footer a:hover{color:var(--ink)}
+.legal{margin-top:40px;color:var(--mute);font-size:13px}
+@media(max-width:900px){.nav nav{display:none}.nav{justify-content:space-between}.mosaic{grid-template-columns:repeat(2,1fr)}.mosaic div:nth-child(n+4){display:none}.mosaic div{margin-top:0!important}.band,.tabs{grid-template-columns:1fr;gap:28px}.band{padding:32px}.ind{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr 1fr}form{grid-template-columns:1fr}}
+@media(max-width:520px){.ind{grid-template-columns:1fr}.nav .btn.line{display:none}}
+h1,h2,h3,.logo,.tab{font-family:Geist,Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.hero h1,.band h2,.sec-h,.panel h3,.plan h3,.final h2{font-weight:700;letter-spacing:-.04em}
+.card h3,.ind h3{font-weight:600;letter-spacing:-.03em}
+.logo{font-weight:700}
+.tab{font-weight:600}
+.mosaic div{position:relative}.mosaic .g{position:absolute;top:16px;left:16px;width:52px;height:52px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.ill{width:min(190px,80%);height:auto}
+.ind a svg{width:56px;height:56px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ind a h3{margin-top:auto}
+.vis{width:100%;max-width:420px;margin-top:28px}.vis svg{width:100%;height:auto;display:block}
+.tog{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
+.tog svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Connected ecosystem hero */
+.ecosystem{max-width:1080px;margin:46px auto 0;padding:10px 0 0}
+.ecosystem svg{display:block;width:100%;height:auto;overflow:visible}
+.eco-route{animation:routeFlow 16s linear infinite}
+.eco-route-two{animation-direction:reverse;animation-duration:20s}
+.eco-node{transform-box:fill-box;transform-origin:center;animation:ecoFloat 5s ease-in-out infinite}
+.eco-delay-one{animation-delay:-1.4s}.eco-delay-two{animation-delay:-2.7s}.eco-delay-three{animation-delay:-3.8s}
+.eco-core{animation:coreGlow 4s ease-in-out infinite}
+.eco-pulse{animation:pulse 2.8s ease-in-out infinite}.eco-pulse.p2{animation-delay:.8s}.eco-pulse.p3{animation-delay:1.5s}
+@keyframes routeFlow{to{stroke-dashoffset:-180}}
+@keyframes ecoFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes coreGlow{0%,100%{scale:1}50%{scale:1.035}}
+@keyframes pulse{0%,100%{opacity:.25;scale:.8}50%{opacity:1;scale:1.5}}
+.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.insight-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;padding:14px;background:var(--bg);transition:transform .25s,border-color .25s}
+.insight-card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.insight-art{height:174px;border-radius:15px;display:grid;place-items:center;overflow:hidden;background:var(--soft)}
+.insight-art svg{width:100%;height:100%;padding:10px}
+.art-ai{background:#f0f1ff}.art-energy{background:#eff7f2}.art-factory{background:#f0f3f7}
+.insight-meta{font-size:12px;color:var(--mute);font-weight:600;margin:18px 4px 9px}
+.insight-card h3{font-size:23px;line-height:1.12;margin:0 4px 10px}
+.insight-card p{font-size:14px;color:var(--mute);margin:0 4px 18px}
+.read-link{font-weight:700;font-size:14px;margin:auto 4px 5px;color:var(--accent)}
+.article-reader{padding:52px 0 72px;border-top:1px solid var(--line)}
+.article-close{border:0;background:transparent;color:var(--accent);font:600 15px Inter, sans-serif;cursor:pointer;padding:8px 0;margin-bottom:28px}
+.article-body{max-width:760px;margin:0 auto}
+.article-body h2{font-size:clamp(34px,5vw,58px);margin:0 0 24px}
+.article-body p{font-size:18px;line-height:1.8;color:var(--mute);margin:0 0 20px}
+@media(max-width:760px){.ecosystem{margin:28px auto 0}.insight-grid{grid-template-columns:1fr}.insight-card{max-width:520px}.insight-art{height:190px}}
+@media(prefers-reduced-motion:reduce){.eco-route,.eco-node,.eco-core,.eco-pulse{animation:none!important}}
+
+
+/* Reference-led editorial illustration treatment */
+.ecosystem{max-width:1120px;margin:34px auto 0;padding:0}
+.ecosystem img{display:block;width:100%;height:auto;max-height:470px;object-fit:contain;margin:0 auto}
+.insight-art{height:190px;border-radius:15px;display:grid;place-items:center;overflow:hidden;background:#fbf5ee}
+.insight-art img{width:100%;height:100%;object-fit:cover;display:block}
+.article-hero-art{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:18px;background:#fbf5ee;margin:0 0 30px}
+.article-body{max-width:790px;margin:0 auto}
+.article-body h2{font-size:clamp(34px,5vw,58px);line-height:1.06;margin:0 0 26px}
+.article-body h3{font-size:25px;line-height:1.15;margin:34px 0 12px}
+.article-body p{font-size:17px;line-height:1.85;color:var(--mute);margin:0 0 18px}
+.article-body .article-intro{font-size:19px;line-height:1.8;color:var(--ink)}
+.article-reader[hidden],#insights[hidden]{display:none!important}
+@media(max-width:760px){.ecosystem{margin:22px auto 0}.ecosystem img{max-height:none}.insight-art{height:210px}.article-hero-art{margin-bottom:22px}}
+
+
+/* Transparent illustration canvases */
+.ecosystem,.insight-art,.art-ai,.art-energy,.art-factory {background:transparent!important}
+.ecosystem img,.insight-art img,.article-hero-art {background:transparent!important;mix-blend-mode:normal}
+.insight-art{overflow:visible}
+.insight-art img{width:100%;height:100%;object-fit:contain;padding:0}
+.article-hero-art{display:block;width:100%;max-height:360px;object-fit:contain;margin:0 auto 34px}
+/* Gentle, coordinated motion across all illustrations */
+.ecosystem img,.insight-art img,.article-hero-art,
+.card .ill,.ind a svg,.vis svg,.insight-art svg {
+  transform-origin:50% 55%;
+  animation:siteIllustrationFloat 6.5s ease-in-out infinite;
+  will-change:transform;
+}
+.insight-card:nth-child(2) .insight-art img,.insight-card:nth-child(2) .insight-art svg,
+.card:nth-child(2) .ill,.ind a:nth-child(2) svg {animation-delay:-1.8s}
+.insight-card:nth-child(3) .insight-art img,.insight-card:nth-child(3) .insight-art svg,
+.card:nth-child(3) .ill,.ind a:nth-child(3) svg {animation-delay:-3.2s}
+.insight-card:hover .insight-art img,.insight-card:hover .insight-art svg {animation-play-state:paused;transform:translateY(-6px) scale(1.025)}
+@keyframes siteIllustrationFloat {
+  0%,100% {transform:translateY(0) rotate(0deg)}
+  50% {transform:translateY(-5px) rotate(.35deg)}
+}
+@media(prefers-reduced-motion:reduce) {
+  .ecosystem img,.insight-art img,.article-hero-art,.card .ill,.ind a svg,.vis svg,.insight-art svg {
+    animation:none!important;will-change:auto
+  }
+}
+
+
+/* High-density versions of the original isometric illustrations */
+.ecosystem img,.insight-art img,.article-hero-art{
+  image-rendering:auto;
+  backface-visibility:hidden;
+}
+.insight-art img{object-fit:contain}
+.article-hero-art{object-fit:contain}
+
+
+/* Dark-theme illustration integration: no bright white cutout panels */
+html[data-theme="dark"] .ecosystem img,
+html[data-theme="dark"] .insight-art img,
+html[data-theme="dark"] .article-hero-art {
+  filter: drop-shadow(0 10px 22px rgba(0,0,0,.22));
+}
+html[data-theme="dark"] .insight-art,
+html[data-theme="dark"] .art-ai,
+html[data-theme="dark"] .art-energy,
+html[data-theme="dark"] .art-factory {
+  background: transparent !important;
+}
+
+
+/* Dark mode illustration outlines: soft white linework, preserved cobalt accents */
+html[data-theme="dark"] .ecosystem img,
+html[data-theme="dark"] .insight-art img,
+html[data-theme="dark"] .article-hero-art { filter: drop-shadow(0 10px 22px rgba(0,0,0,.22)); }
+
+/* Careers and recognitions */
+.recognition-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.recognition-card{min-height:190px;border:1px solid var(--line);border-radius:24px;padding:30px;background:var(--soft);display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:22px}
+.recognition-card img{display:block;max-width:100%;width:auto;height:66px;max-height:66px;object-fit:contain;object-position:left center}
+.recognition-card .recognition-name{font-size:19px;font-weight:700;letter-spacing:-.025em}
+.recognition-card .recognition-caption{font-size:14px;color:var(--mute);margin-top:4px}
+.career-panel{margin-top:36px;padding:48px;border-radius:28px;background:var(--soft);display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.career-panel h3{font-size:clamp(26px,3.4vw,40px);font-weight:700;max-width:17ch}
+.career-panel p{font-size:17px;color:var(--mute);max-width:54ch;margin:16px 0 24px}
+.career-art{min-height:190px;display:grid;place-items:center}
+.career-art svg{width:min(100%,250px);height:auto;overflow:visible}
+@media(max-width:760px){.recognition-grid{grid-template-columns:1fr}.career-panel{grid-template-columns:1fr;padding:30px;gap:14px}.career-art{min-height:130px}.recognition-card{min-height:160px}}
+
+
+/* Centered navigation with a right-aligned contact action */
+.nav nav{flex:1;justify-content:center;margin-right:0}
+.nav-actions{display:flex;align-items:center;gap:14px;margin-left:auto}
+.nav-contact{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;text-decoration:none;transition:opacity .2s ease}
+.nav-contact:hover{opacity:.82}
+@media(max-width:760px){.nav{gap:12px}.nav nav{display:none}.nav-actions{gap:9px}.nav-contact{min-height:38px;padding:0 16px;font-size:13px}}
+.logo img{display:block;height:26px;width:auto}
+
+/* Requested updates */
+html,body{overflow-x:clip}
+.hero{padding-top:12px}.ecosystem{margin-top:0;padding-top:0}
+.mosaic div{margin-top:0!important;background:var(--soft)!important;color:var(--ink)!important;transition:background .25s,color .25s,box-shadow .25s,transform .25s}
+.mosaic div:hover,.ind a:hover{background:#2f4bff!important;color:#fff!important;box-shadow:0 12px 32px rgba(47,75,255,.45);transform:translateY(-4px)}
+.ind a{transition:background .25s,color .25s,box-shadow .25s,transform .25s}
+.card{border:2px solid transparent;transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:#2f4bff;box-shadow:0 0 18px rgba(47,75,255,.35)}
+.rail{--l:0px;--r:120px;padding-bottom:24px;scrollbar-width:none;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--l),#000 calc(100% - var(--r)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--l),#000 calc(100% - var(--r)),transparent)}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+@property --spin{syntax:"<angle>";initial-value:0deg;inherits:false}
+.chat{border:2px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,conic-gradient(from var(--spin),var(--line) 0 60%,#8fa0ff 78%,#2f4bff 90%,var(--line)) border-box;box-shadow:0 0 24px rgba(47,75,255,.18);animation:spin 4s linear infinite}
+@keyframes spin{to{--spin:360deg}}
+@media(prefers-reduced-motion:reduce){.chat{animation:none}}
+#desc h3{font-size:30px;font-weight:700;margin-top:32px}#desc p{color:var(--mute);font-size:18px;margin:14px 0 18px}#desc ul{padding-left:20px;line-height:1.9;margin:0 0 24px}
+.panel{display:grid;align-items:center;position:sticky;top:96px}.panel .vis{margin:0 auto;max-width:520px}
+@media(max-width:900px){.panel{position:static;min-height:0;padding:24px}}
+</style>
+
+<link rel="stylesheet" href="/glass.css">
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Ozta Labs home"><img src="/assets/ozta-logo.jpg" alt="Ozta Labs" width="123" height="26"></a>
+  <nav aria-label="Main"><a href="/#products">Services</a><a href="/#solutions">Solutions</a><a href="/#industries">Industries</a></nav>
+  <div class="nav-actions"><a class="nav-contact" href="/#contact">Contact</a></div>
+</div></header>
+<main><div class="wrap"><a class="back" href="/#insights">← Back to insights</a><article class="article-body">
+  <div class="kick">AI &amp; automation · Business operations</div><h2>From manual work to intelligent operations: how AI and workflow automation help businesses</h2>
+  <picture><source media="(prefers-color-scheme:dark)" srcset="/assets/img-8af3d081e7.webp"><img class="article-hero-art" src="/assets/img-b193968bd2.webp" alt="A business professional collaborating with an AI assistant and digital workflow dashboards"></picture>
+  <p class="article-intro">Many growing businesses still depend on spreadsheets, phone calls and messaging groups to coordinate everyday work. These tools are familiar, but as teams and operations expand, information becomes scattered, approvals slow down and managers lose time chasing updates. Digital workflow automation brings routine work into a shared, trackable system.</p>
+  <h3>What are intelligent business operations?</h3>
+  <p>Intelligent operations combine clearly defined workflows, connected business software and automation. Instead of asking employees to manually pass every update from one person to another, a system can assign tasks, notify the right owner, collect evidence, route approvals and keep a live record of progress. Artificial intelligence can add another layer by helping people find information, summarise reports, classify requests and ask questions in natural language.</p>
+  <h3>Where can workflow automation make a difference?</h3>
+  <p>Useful starting points include purchase and expense approvals, employee onboarding, customer enquiries, service requests, inventory updates, daily site reports and recurring compliance checks. A field supervisor might submit a checklist from a mobile phone; the system can flag a missed inspection, notify the responsible manager and record the resolution. A business owner can then see outstanding work without waiting for a manually prepared report.</p>
+  <h3>Why connected data matters</h3>
+  <p>Automation is only as reliable as the information it uses. When customer records, project tasks, documents and operational data are held in disconnected tools, teams create duplicate entries and work from different versions of the truth. Integrating the systems a business already uses can reduce repeated data entry and create a consistent view of activity. Access controls, audit history and clear ownership are important parts of that foundation.</p>
+  <h3>How to introduce AI responsibly</h3>
+  <p>Start with a process that is repetitive, measurable and currently causes delays. Map the people, decisions, inputs and exceptions before choosing technology. Automate predictable steps first, keep human approval for sensitive decisions, and test the workflow with a small group. Measure cycle time, missed hand-offs, error rates and employee effort. AI should support accountable people, not make unreviewed decisions where judgement or customer trust is essential.</p>
+  <h3>Building a practical roadmap</h3>
+  <p>A useful roadmap typically moves from process discovery to a focused pilot, then integration and gradual rollout. Document the current process, define what success looks like, connect the minimum required systems and train the people who will use the workflow. Review adoption and outcomes after launch. This approach helps businesses avoid large, disconnected software projects and build capabilities around real operational needs.</p>
+  <p>At Ozta Labs, we design business software, AI assistants and workflow automation around the way teams actually work—from internal approvals and reporting to connected enterprise operations.</p>
+</article></div></main>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><div class="logo"><img src="/assets/ozta-logo.jpg" alt="Ozta Labs" width="123" height="26"></div><p style="color:var(--mute);max-width:30ch">Everyday Tech. Made Useful.</p></div>
+    <div><h4>Explore</h4><a href="/#products">Services</a><a href="/#solutions">Solutions</a><a href="/#industries">Industries</a></div>
+    <div><h4>Company</h4><a href="about-us.html">About us</a><a href="about-us.html#team">Our team</a><a href="/#recognitions">Recognitions</a><a href="/#careers">Careers</a></div>
+    <div><h4>Contact</h4><a href="mailto:rajath@oztalabs.com">rajath@oztalabs.com</a><a href="tel:+919483979042">+91 94839 79042</a><a href="mailto:work@oztalabs.com">Careers: work@oztalabs.com</a></div>
+  </div>
+  <div class="legal">© 2026 Ozta Labs Pvt. Ltd. All rights reserved.</div>
+</div></footer>
+</body>
+</html>
