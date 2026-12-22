@@ -1,0 +1,39 @@
+/* logo */
+.logo img{height:20px!important;width:auto!important}
+.nav{height:60px}
+/* glass */
+body{background:var(--bg)}
+header{background:color-mix(in srgb,var(--bg) 55%,transparent)!important;-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom-color:color-mix(in srgb,var(--line) 60%,transparent)!important}
+.band,.panel,.card,.ind a,.mosaic div,.plan,.insight-card,.recognition-card,footer,form{background:color-mix(in srgb,var(--soft) 55%,transparent)!important;-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),0 8px 30px rgba(20,30,90,.07)}
+form{padding:28px;border-radius:24px}
+.mosaic div:hover,.ind a:hover{background:#2f4bff!important}
+/* about page stays centred */
+.about main,.about footer{text-align:center}
+.article-body{max-width:760px;margin:0 auto}
+.back{display:inline-block;margin:32px 0 20px;color:var(--accent);font-weight:600}
+
+.logo img{mix-blend-mode:multiply}
+/* description opens under the chosen item */
+.tablist #desc{padding:4px 0 28px;border-bottom:1px solid var(--line)}
+#desc h3{display:none}
+/* next card stays visible, with arrows */
+.rail{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.45),#000 var(--l),#000 calc(100% - var(--r)),rgba(0,0,0,.45))!important;mask-image:linear-gradient(90deg,rgba(0,0,0,.45),#000 var(--l),#000 calc(100% - var(--r)),rgba(0,0,0,.45))!important}
+.arrows{display:flex;justify-content:center;gap:14px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:0;background:#2f4bff;color:#fff;font-size:20px;cursor:pointer}
+.arrows button:disabled{opacity:.3;cursor:default}
+/* about page */
+.about .hero{margin-left:auto;margin-right:auto}.about .hero h1,.about .hero p,.about .section h2,.about .section-head p,.about .contact-panel h2,.about .contact-panel p{margin-left:auto;margin-right:auto}
+.about .hero-actions{justify-content:center}
+.about .section-head,.about .contact-panel{grid-template-columns:1fr;justify-items:center}
+.about .recognition{align-items:center}.about .recognition img{object-position:center}
+.about .story-copy,.about .principle,.about .recognition{background:color-mix(in srgb,var(--soft) 55%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+img[src="/assets/startup-karnataka.png"]{height:64px!important;width:auto!important;max-width:100%!important;object-fit:contain;margin:0 auto}
+@media(prefers-color-scheme:dark){img[src="/assets/startup-karnataka.png"]{background:#fff;border-radius:10px;padding:8px}}
+/* pricing cards turn black on hover */
+.plan{transition:background .25s,color .25s,border-color .25s,transform .25s}
+.plan:hover{background:#0a0a0a!important;border-color:#0a0a0a;color:#fff;transform:translateY(-4px)}
+.plan:hover h3{color:#fff}.plan:hover p{color:#c8c8c8}
+.plan:hover .btn{background:#fff;color:#0a0a0a;border-color:#fff}
+.plan:hover .badge,.plan:hover .tag,.plan:hover [class*=pill]{background:#fff;color:#0a0a0a}
+img[src="/assets/dpiit-black.png"]{height:64px;width:auto;max-width:100%;object-fit:contain}
+@media(prefers-color-scheme:dark){img[src="/assets/dpiit-black.png"]{background:#fff;border-radius:10px;padding:8px}}
